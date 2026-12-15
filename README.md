@@ -1,7 +1,5 @@
 # sherlock-rs
 
-![star history](assets/star-history.svg)
-
 sherlock 的 Rust 重写版。输入用户名，并发探测 400+ 社交网站，输出哪些站点存在同名账号。
 
 ## 为什么重写
@@ -44,3 +42,9 @@ cargo build --release
 ## 验证
 
 以 `torvalds` 为输入，Rust 版命中 87/481 个站点，耗时 88 秒；主要延迟来自外部站点本身的响应速度。
+
+## Star 增长曲线
+
+![star history](assets/star-history.svg)
+
+> 更新图表：`python3 scripts/star_history.py zeno-ling/sherlock-rs assets/star-history.svg`
