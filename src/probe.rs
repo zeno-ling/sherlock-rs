@@ -43,9 +43,9 @@ pub async fn probe_site(
 
     // 用户名不符合站点规则，无需发请求
     if let Some(re_str) = &entry.regex_check {
-        match regex::Regex::new(re_str) {
+        match fancy_regex::Regex::new(re_str) {
             Ok(re) => {
-                if !re.is_match(username) {
+                if !re.is_match(username).unwrap_or(false) {
                     return Ok(SiteResult {
                         site: site.to_string(),
                         url_user,

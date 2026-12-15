@@ -1,2 +1,4 @@
 /target
 Cargo.lock
+bench/.venv
+bench/py_out.txt
