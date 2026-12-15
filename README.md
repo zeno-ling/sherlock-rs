@@ -1,5 +1,7 @@
 # sherlock-rs
 
+![star history](assets/star-history.svg)
+
 sherlock 的 Rust 重写版。输入用户名，并发探测 400+ 社交网站，输出哪些站点存在同名账号。
 
 ## 为什么重写
